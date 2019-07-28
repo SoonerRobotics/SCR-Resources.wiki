@@ -6,7 +6,7 @@ ROS is a framework for developing software for robotic systems. It allows for pa
 
 ROS uses a publisher-subscriber (pub-sub) system to enable communication between parallel programs called nodes. Nodes can publish and subscribe to multiple topics. Shown below is an example of how ROS would work on an SCR robot:
 
-![Example-ROS-System.png](https://files.nuclino.com/files/9f740984-b8d8-42f9-886f-b2e8ac04bf31/Example-ROS-System.png)
+![Example-ROS-System.png](https://github.com/SoonerRobotics/SCR-Resources/blob/master/pictures/Example-ROS-System.png)
 
 The first thing you'll notice in the above image is all of the nodes. Some nodes take in sensor data (either through a topic like the collision avoidance node, or through electrical connection like the sensor fusion node). Nodes can output messages to a topic, like with the path planning node sending the next goal position to the navigation node. Nodes can run on embedded systems, like the arduino node, and can output commands to actuators.\
 \

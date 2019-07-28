@@ -15,7 +15,7 @@ The PID controller is used to reduce control error in robotics. One good example
 
 **Equations**
 
-![PID.png](https://files.nuclino.com/files/0b2a4db9-248a-4f0f-975b-01839d51640f/PID.png)
+![PID.png](https://github.com/SoonerRobotics/SCR-Resources/blob/master/pictures/PID.png)
 
 *Image made by Justin Kleiber*
 
@@ -85,7 +85,7 @@ With gain computed, the EKF can choose how much to value each model. Once the tw
 
 In order to handle non-linear models, the EKF utilizes Jacobians to linearize the data it is given. Put simply, a Jacobian is a matrix of partial derivatives relating how each variable depends on every other variable. You can read more about computing Jacobians on Wikipedia: [Jacobian matrix and determinant - Wikipedia](https://en.wikipedia.org/wiki/Jacobian_matrix_and_determinant)
 
-![jacobian.svg](https://files.nuclino.com/files/e6cec95e-2463-4a13-bf64-d4ca220780d4/jacobian.svg)
+![jacobian.svg](https://github.com/SoonerRobotics/SCR-Resources/blob/master/pictures/jacobian.svg)
 
 *Image from Wikipedia*
 
@@ -93,7 +93,7 @@ In order to handle non-linear models, the EKF utilizes Jacobians to linearize th
 
 Note: all things with hats (the "^" symbol on top of the letter) indicate a prediction in the literature (sometimes a single letter is used to represent multiple things).  You'll notice the **x** prediction for state k is formed from the k-1 state, and then is used in the update step.
 
-![kalman.png](https://files.nuclino.com/files/32add7c6-8874-4662-a0f4-f922962b8901/kalman.png)
+![kalman.png](https://github.com/SoonerRobotics/SCR-Resources/blob/master/pictures/kalman.png)
 
 *Image screenshot from Wikipedia. Note: There are many different formulations of EKFs, and this is one of many.*
 
