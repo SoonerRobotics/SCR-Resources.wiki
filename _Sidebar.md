@@ -1,7 +1,6 @@
 * [Home](https://github.com/SoonerRobotics/SCR-Resources/wiki)
 * [General]
     * [New Member First Day](https://github.com/SoonerRobotics/SCR-Resources/wiki/New-Member-First-Day)
-    * [Team Philosophy](https://github.com/SoonerRobotics/SCR-Resources/wiki/Justin's-SCR-Manifesto-_-Team-Philosophy)
     * [Careers and Internships](https://github.com/SoonerRobotics/SCR-Resources/wiki/Careers,-Internships,-Graduate-Schools)
     * [Design Strategy and Project Management](https://github.com/SoonerRobotics/SCR-Resources/wiki/Design-Strategy-_-Project-Management)
 
