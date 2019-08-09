@@ -12,3 +12,7 @@ More information about ArduinoJson can be found here: [ArduinoJson: Efficient JS
 # Adafruit TiCoServo
 
 If your servo is twitching and you are using LED lights on your robot, this library helped a lot with reducing the twitching: [The TiCoServo Library | Using NeoPixels and Servos Together...](https://learn.adafruit.com/neopixels-and-servos/the-ticoservo-library)
+
+# Arduino Library List
+
+A list of all arduino libraries can be found here: [https://www.arduinolibraries.info/](https://www.arduinolibraries.info/)
