@@ -2,7 +2,7 @@
 * [General]
     * [New Member First Day](https://github.com/SoonerRobotics/SCR-Resources/wiki/New-Member-First-Day)
     * [Careers and Internships](https://github.com/SoonerRobotics/SCR-Resources/wiki/Careers,-Internships,-Graduate-Schools)
-    * [Design Strategy and Project Management](https://github.com/SoonerRobotics/SCR-Resources/wiki/Design-Strategy-_-Project-Management)
+    * [Design Strategy and Project Management](https://github.com/SoonerRobotics/SCR-Resources/wiki/Design-Strategy-and-Project-Management)
 
 * [Robot Theory]
     * [Control Theory](https://github.com/SoonerRobotics/SCR-Resources/wiki/Control-Theory)
