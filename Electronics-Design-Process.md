@@ -9,7 +9,7 @@ This procedure is here to ensure the hardware we produce is high quality before 
 5. Submit the PR
 
 ## Review Process
-Answer the following questions. They all need to have positive responses before you approve anything
+Answer the following questions. They all need to have positive responses before you approve anything\
 **Objective Questions**
 1. Does this have the correct inputs?
 2. Does this have the correct outputs?
