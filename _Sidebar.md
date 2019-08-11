@@ -17,6 +17,7 @@
     * [Git](https://github.com/SoonerRobotics/SCR-Resources/wiki/Git)
     * [Educational Resources](https://github.com/SoonerRobotics/SCR-Resources/wiki/Education-Resources)
 * **Electrical Resources**
+    * [Electronics Design Process](https://github.com/SoonerRobotics/SCR-Resources/wiki/Electronics-Design-Process)
     * [Schematics](https://github.com/SoonerRobotics/SCR-Resources/wiki/Schematics)
 * **Mechanical Resources**
 * **Past Competition Lessons**
