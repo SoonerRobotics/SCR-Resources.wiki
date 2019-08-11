@@ -9,13 +9,10 @@ This procedure is here to ensure the hardware we produce is high quality before 
 5. Submit the PR
 
 ## Review Process
-Answer the following questions. They all need to have positive responses before you approve anything\
-**Objective Questions**
+Answer the following questions. They all need to have positive responses before you approve anything
 1. Does this have the correct inputs?
 2. Does this have the correct outputs?
 3. Will this work as expected?
-
-**Subjective Questions**
 4. Is this modular enough? (if it is hard to answer #3 it might not be)
 5. Is the schematic / PCB design clean enough? (if you have trouble reading the design, then it is not clean enough)
 6. Should something be added? (adding things should be rare. Modular design should be the focus)
