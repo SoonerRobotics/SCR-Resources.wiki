@@ -21,6 +21,7 @@
     * [Electronics Design Process](https://github.com/SoonerRobotics/SCR-Resources/wiki/Electronics-Design-Process)
     * [Schematics](https://github.com/SoonerRobotics/SCR-Resources/wiki/Schematics)
 * **Mechanical Resources**
+    * [3D Printers](https://github.com/SoonerRobotics/SCR-Resources/wiki/3D-Printers)
 * **Past Competition Lessons**
     * [RoboMagellan](https://github.com/SoonerRobotics/SCR-Resources/wiki/RoboMagellan)
     * [IEEE](https://github.com/SoonerRobotics/SCR-Resources/wiki/IEEE)
