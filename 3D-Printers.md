@@ -8,7 +8,11 @@ You can contact these people to get help with the 3D Printers. Please attempt to
 ## SCR Anet A8 Cura Definition
 https://raw.githubusercontent.com/SoonerRobotics/SCR-Resources/master/3dprinter/scr_anet_a8.def.json
 
-Download `scr_anet_a8.def.json` from the link above and place it into `C:\Program Files\Ultimaker Cura 4.3\resources\definitions`. This may be a different folder for you depending on your Cura version, install location, and operating system. Once you do this, open Cura or restart it if you already have it open. Navigate in the menu bar to `Settings > Printer > Manage Printers...`. Select `Add` at the top. Select `Add a non-networked printer` and scroll down until you find the `Anet` category. Open it and select `SCR Anet A8` and then click `Add`. You can now use the `SCR Anet A8` printer profile!
+1. Download `scr_anet_a8.def.json` from the link above and place it into `C:\Program Files\Ultimaker Cura 4.3\resources\definitions`. This may be a different folder for you depending on your Cura version, install location, and operating system.
+2. Open Cura or restart it if you already have it open.
+3. Navigate in the menu bar to `Settings > Printer > Manage Printers...`. Select `Add`. 
+4. Select `Add a non-networked printer` and scroll down until you find the `Anet` category. Open it and select `SCR Anet A8` and then click `Add`. 
+5. You can now use the `SCR Anet A8` printer profile!
 
 Using the definition will result in better printing time estimation along with some other low-level improvements.
 
