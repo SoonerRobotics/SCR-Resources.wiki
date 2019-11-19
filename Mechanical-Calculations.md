@@ -1,1 +1,1 @@
-This torque calculator can be used to calculate necessary wheel size/motor power to go up ramps. 
+[This torque calculator](https://github.com/SoonerRobotics/SCR-Resources/blob/master/documents/Torque%20Calculations.xlsx) can be used to calculate necessary wheel size/motor power to go up different sized ramps. 
