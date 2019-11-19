@@ -22,6 +22,7 @@
     * [Schematics](https://github.com/SoonerRobotics/SCR-Resources/wiki/Schematics)
 * **Mechanical Resources**
     * [3D Printers](https://github.com/SoonerRobotics/SCR-Resources/wiki/3D-Printers)
+    * [Calculations](https://github.com/SoonerRobotics/SCR-Resources/wiki/Mechanical-Calculations)
 * **Past Competition Lessons**
     * [RoboMagellan](https://github.com/SoonerRobotics/SCR-Resources/wiki/RoboMagellan)
     * [IEEE](https://github.com/SoonerRobotics/SCR-Resources/wiki/IEEE)
