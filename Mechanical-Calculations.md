@@ -1,0 +1,1 @@
+This torque calculator can be used to calculate necessary wheel size/motor power to go up ramps. 
