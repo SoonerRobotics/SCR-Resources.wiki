@@ -12,7 +12,7 @@
 
 # **Interview Guidelines Based on Internship**
 ## Cesium Astro 
-### Electrical Internship - Technical Interview - Sarah Brown - Denied
+### Electrical Internship - Technical Interview - Sarah Brown - Rejected
 Questions asked were about projects that I had done and how things worked.  If you mention something that you worked on be prepared to answer how and why it worked.  Make sure to read up about the company beforehand and be prepared to ask a couple of questions.  
 
 1. Did you look at our website/what do know about our projects?
