@@ -19,7 +19,7 @@
     * [Educational Resources](https://github.com/SoonerRobotics/SCR-Resources/wiki/Education-Resources)
 * **Electrical Resources**
     * [Electronics Design Process](https://github.com/SoonerRobotics/SCR-Resources/wiki/Electronics-Design-Process)
-    * [KiCAD Help](https://github.com/SoonerRobotics/SCR-Resources/wiki/KiCAD-Help)
+    * [KiCAD Help](https://github.com/SoonerRobotics/SCR-Resources/wiki/KiCAD)
     * [Schematics](https://github.com/SoonerRobotics/SCR-Resources/wiki/Schematics)
 * **Mechanical Resources**
     * [3D Printers](https://github.com/SoonerRobotics/SCR-Resources/wiki/3D-Printers)
