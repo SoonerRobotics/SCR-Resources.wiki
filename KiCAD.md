@@ -15,6 +15,7 @@ It's best to follow the instructions on the [KiCAD Downloads Page](https://kicad
 
 ### Symbols, Footprints
 
+
 # Adding SCR KiCAD Lib to your KiCAD Environment
 1. Clone the [SCR KiCAD Library](https://github.com/SoonerRobotics/SCR_KiCAD_Lib) to a place you can find it.
 2. Make sure you have the latest version of KiCAD installed. At the time of writing the latest version is 5.1.5 (1/15/2020)
