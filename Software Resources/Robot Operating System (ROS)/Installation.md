@@ -2,7 +2,7 @@
 
 As of 2019 in SCR, we use ROS Melodic (In the past we used ROS Kinetic). To install this, you'll need a Linux OS - a lot of our members have experience with Ubuntu, so the choice operating system for ROS Melodic will be Ubuntu 18.04 
 
-Details about how to install ROS Melodic are on the [ROS website](http://wiki.ros.org/melodic/Installation/Ubuntu). Check out the [Linux Dual Booting guide](https://app.nuclino.com/SCR/Engineering/Linux-Installation-Guide-84d5435c-7b7d-4eba-a5bd-f4b921ffd1dd) for help with Linux installations if you haven't dual booted your computer before.
+Details about how to install ROS Melodic are on the [ROS website](http://wiki.ros.org/melodic/Installation/Ubuntu). Check out the [Linux Dual Booting guide](Linux Installation Guide) for help with Linux installations if you haven't dual booted your computer before.
 
 # Legacy Instructions
 
