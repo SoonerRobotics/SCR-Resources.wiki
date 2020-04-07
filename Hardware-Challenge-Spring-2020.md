@@ -1,13 +1,22 @@
 # Intro
+With the use of PCB design, complex circuits can be easier to construct and produce. PCBs make cable management easier and prevent short circuits/broken connections.  
 
+Through your ECE classes and SCR, you will become familiar with three different PCB design software suites: Eagle (used in circuits lab), KiCAD (free open-source software), and Altium Designer.  SCR recently acquired a sponsorship from Altium to use this software!
+
+By completing the following challenges you can increase your PCB layout knowledge and boost your resume.  This challenges focus on elements that could be incorporated into future robotic designs.
 
 ***
 
 # Basic: 555 Timer Circuit
+Pick a schematic from the [555 timer website](http://www.555-timer-circuits.com/) and recreate it in Altium.  After creating the schematic, complete the PCB layout.  This challenge focuses on becoming familiar with Altium designer and developing basic PCB skills.
+
+From the website there are a couple of schematics that could be used for future SCR projects.  These are the servo tester, stepper motor controller, and servo controller.  However, feel free to pick whichever schematic looks the most interesting.  Try to make your finished product as small as possible!
 
 # Basic 2: Buck Convertor
+Buck convertors are widely used in SCR to provide the correct amount of voltage for different components. Knowing how they work is very useful and can be helpful to your career (might show up in interview questions).  Research, create a schematic, and design a PCB for a buck convertor. Provide documentation of your research.
 
 # Immediate: Voltage/Current monitoring
+In robotics it is often important to know what the different voltages/currents are in different electronic areas on a robot.  This could be used to measure battery level or guarantee safe levels to not fry electronic components.  Research, create a schematic, and design a PCB for either voltage or current monitoring for a robot.  Provide documentation of your research.
 
 # Expert: Microcontroller
 Welcome to the SCR Microcontroller Challenge! Over the next three weeks we will be developing our own microcontroller boards from scratch. The microcontroller PCB you develop can be general purpose (think like an Arduino) or it can be application specific (can help with a certain part of the robot like motor control, sensing, etc.) Be creative! The goal here is to learn about advanced PCB design while passing the time over the break / isolation period.
