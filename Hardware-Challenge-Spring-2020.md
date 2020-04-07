@@ -5,6 +5,8 @@ Through your ECE classes and SCR, you will become familiar with three different 
 
 By completing the following challenges you can increase your PCB layout knowledge and boost your resume.  This challenges focus on elements that could be incorporated into future robotic designs.
 
+By completing these challenges in order, it should prepare you to complete the next one.
+
 ***
 
 # Basic: 555 Timer Circuit
