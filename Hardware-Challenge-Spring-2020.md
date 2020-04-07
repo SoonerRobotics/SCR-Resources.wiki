@@ -3,9 +3,7 @@ With the use of PCB design, complex circuits can be easier to construct and prod
 
 Through your ECE classes and SCR, you will become familiar with three different PCB design software suites: Eagle (used in circuits lab), KiCAD (free open-source software), and Altium Designer.  SCR recently acquired a sponsorship from Altium to use this software!
 
-By completing the following challenges you can increase your PCB layout knowledge and boost your resume.  This challenges focus on elements that could be incorporated into future robotic designs.
-
-By completing these challenges in order, it should prepare you to complete the next one.
+By completing the following challenges you can increase your PCB layout knowledge and boost your resume.  These challenges focus on elements that could be incorporated into future robotic designs.  By completing them in order, each challenge should prepare you to complete the next one.
 
 ***
 
