@@ -21,6 +21,7 @@
     * [Electronics Design Process](https://github.com/SoonerRobotics/SCR-Resources/wiki/Electronics-Design-Process)
     * [KiCAD Help](https://github.com/SoonerRobotics/SCR-Resources/wiki/KiCAD)
     * [Schematics](https://github.com/SoonerRobotics/SCR-Resources/wiki/Schematics)
+    * [CAN bus] (https://github.com/SoonerRobotics/SCR-Resources/wiki/CAN-bus)
 * **Mechanical Resources**
     * [3D Printers](https://github.com/SoonerRobotics/SCR-Resources/wiki/3D-Printers)
     * [Calculations](https://github.com/SoonerRobotics/SCR-Resources/wiki/Mechanical-Calculations)
